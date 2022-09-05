@@ -6,13 +6,13 @@
 ldi(arr, val)<br>
 >load val (if specified) number of integer into array or until no input<br>
 
-ldie(arr, val)<br>
+ldie(arr, val, env)<br>
 >load val (if specified) number of integer into array or until no input     evaluates expression<br>
 
 ldf(arr, val)<br>
 >load val (if specified) number of float into array or until no input<br>
 
-ldfe(arr, val)<br>
+ldfe(arr, val, env)<br>
 >load val (if specified) number of float into array or until no input      evaluates expression<br>
 
 ldc(arr, val)<br>
@@ -24,5 +24,8 @@ ldw(arr, val)<br>
 lda(x,y)<br>
 >returns X x Y 2d array from csv<br>
 
-ldae(x,y)<br>
+ldae(x,y, env)<br>
 >returns X x Y 2d array from csv      evaluates expression<br>
+
+
+call globals() when using env
