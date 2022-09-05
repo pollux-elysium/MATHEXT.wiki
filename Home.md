@@ -79,3 +79,13 @@ det(a) return determinant of a<br>
 inv(a) return inverse of a<br>
 > [solve](https://numpy.org/doc/stable/reference/generated/numpy.linalg.solve.html) as asolve<br>
 asolve(a,b) return solution of a x = b<br>
+
+[load](https://github.com/pollux-elysium/MATHEXT/wiki/load)
+>ldi<br>
+>ldie<br>
+>ldf<br>
+>ldfe<br>
+>lda<br>
+>ldae<br>
+>ldc<br>
+ldw<br>
