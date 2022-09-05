@@ -98,7 +98,7 @@ load char to list<br>
 ldw<br>
 load word to list<br>
 
-[stat](https://github.com/pollux-elysium/MATHEXT/wiki/stat)
+[stat](https://github.com/pollux-elysium/MATHEXT/wiki/Stat)
 >percentile(data,percent)<br>
 return percentile of data<br>
 >tree(data,separation)<br>
@@ -107,3 +107,14 @@ return tree of data<br>
 return frequency of data<br>
 >undupe(data)<br>
 return unduplicated data<br>
+
+[listelemop](https://github.com/pollux-elysium/MATHEXT/wiki/List-Element-Operation)
+>add<br>
+add elementwise<br>
+>sub<br>
+subtract elementwise<br>
+>mul<br>
+multiply elementwise<br>
+>div<br>
+divide elementwise<br>
+
