@@ -1,4 +1,4 @@
-[MATHEXT.degRad](github.com/pollux-elysium/MATHEXT/blob/master/degRad.py)
+[MATHEXT.degRad](https://github.com/pollux-elysium/MATHEXT/blob/master/degRad.py)
 
 ***
 
