@@ -1,6 +1,6 @@
 Welcome to the MATHEXT wiki!
 
-Recommended to use in repl with import *
+Recommended to use in repl with import * <br>
 All angle in radians unless specified otherwise
 
 ***
