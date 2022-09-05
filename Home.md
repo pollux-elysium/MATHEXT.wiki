@@ -50,7 +50,7 @@ med(data) return median<br>
 gmean(data) return geometric mean<br>
 [hmean](https://docs.python.org/3/library/statistics.html#statistics.harmonic_mean)<br>
 hmean(data) return harmonic mean<br>
-[stdev] (https://docs.python.org/3/library/statistics.html#statistics.stdev)<br>
+[stdev](https://docs.python.org/3/library/statistics.html#statistics.stdev)<br>
 stdev(data) return standard deviation<br>
 [pstdev](https://docs.python.org/3/library/statistics.html#statistics.pstdev)<br>
 pstdev(data) return population standard deviation<br>
