@@ -82,10 +82,28 @@ asolve(a,b) return solution of a x = b<br>
 
 [load](https://github.com/pollux-elysium/MATHEXT/wiki/load)
 >ldi<br>
+load int to list<br>
 >ldie<br>
+load int to list with evaluate<br>
 >ldf<br>
+load float to list<br>
 >ldfe<br>
+load float to list with evaluate<br>
 >lda<br>
+return 2d numpy array<br>
 >ldae<br>
+return 2d numpy array with evaluate<br>
 >ldc<br>
+load char to list<br>
 ldw<br>
+load word to list<br>
+
+[stat](https://github.com/pollux-elysium/MATHEXT/wiki/stat)
+>percentile(data,percent)<br>
+return percentile of data<br>
+>tree(data,separation)<br>
+return tree of data<br>
+>freq(data)<br>
+return frequency of data<br>
+>undupe(data)<br>
+return unduplicated data<br>
